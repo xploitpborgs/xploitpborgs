@@ -128,22 +128,21 @@ A collection of cybersecurity and digital-forensics assignments completed during
 
 ## GitHub Statistics 📊
 
+## GitHub Statistics 📊
+
 <p align="center">
   <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=xploitpborgs&show_icons=true&theme=github_dark&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api?username=xploitpborgs&show_icons=true&theme=github_dark&hide_border=true&cache_seconds=86400&v=2"
     alt="Oluwasola's GitHub statistics"
   />
 </p>
 
 <p align="center">
   <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=xploitpborgs&layout=compact&theme=github_dark&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=xploitpborgs&layout=compact&theme=github_dark&hide_border=true&cache_seconds=86400&v=2"
     alt="Oluwasola's most used languages"
   />
 </p>
-
 ---
 
 ## Professional Interests 🎯
