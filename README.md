@@ -65,25 +65,6 @@ I build secure systems, practical business applications and AI-enabled cybersecu
 
 ## Featured Projects 💻
 
-### 🏨 EHMS — Enterprise Hotel Management System
-
-A modern enterprise hotel management platform designed to support hotel operations through:
-
-- Reservations and room management
-- Guest profiles and check-in workflows
-- Folios, payments and cashier shifts
-- Night audit operations
-- Staff rota management
-- Purchase and maintenance approvals
-- Internal memo approval workflows
-- Administrative reporting
-
-**Technologies:** Next.js, React, Tailwind CSS, Supabase/PostgreSQL and shadcn/ui.
-
-> Currently under development.
-
----
-
 ### 🧠 [AI-Based Impersonation and Social Engineering Study](https://github.com/xploitpborgs/social-engineering-ai-study)
 
 A Master's research data-collection application investigating university students' susceptibility to AI-driven impersonation attacks on social media.
